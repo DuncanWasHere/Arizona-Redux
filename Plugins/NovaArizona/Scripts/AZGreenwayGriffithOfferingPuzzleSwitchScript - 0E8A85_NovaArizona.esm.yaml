@@ -1,0 +1,58 @@
+FormKey: 0E8A85:NovaArizona.esm
+EditorID: AZGreenwayGriffithOfferingPuzzleSwitchScript
+FormVersion: 15
+Fields:
+  MetadataSummary:
+    RefCount: 2
+    VariableCount: 2
+    Enabled: 1
+  CompiledScript: 0x1D000000100008000200C3000000000015000B00660100060020586B11000015000B0066020006002058CE1000001600120001000E002072010058231000002031203D3D1C0001002110020000001800120002000E002072010058231000002030203D3D1C0001002210020000001C000200DD10070001006E01000000190000001600120001000E0020720200589D1000002033203D3D1C000200DD10070001006E010000001800120001000E0020720200589D1000002031203D3D1C000200DD10070001006E000000001900000011000000
+  SourceCode: >-
+    scn AZGreenwayGriffithOfferingPuzzleSwitchScript
+
+
+    begin onactivate
+
+
+    ref myLink
+
+    ref rSelf
+
+    set myLink to getLinkedRef
+
+    set rSelf to GetSelf
+    	
+    	if myLink.getdisabled == 1
+    		myLink.enable
+    	
+    	elseif myLink.getdisabled == 0
+    		myLink.disable
+    		rSelf.setopenstate 1
+
+    	endif
+
+    	if rSelf.getopenstate == 3
+    		rSelf.setopenstate 1
+
+    	elseif rSelf.getopenstate == 1
+    		rSelf.setopenstate 0
+
+    	endif
+
+    end
+  LocalVariables:
+  - Data:
+      Index: 1
+      Unknown: 0x402D2B1E0000000000000000
+      Unknown2: 0x6E517565737400
+    Name: myLink
+  - Data:
+      Index: 2
+      Unknown: 0xE0072B1E0000000000000000
+      Unknown2: 0x6674416C61726D
+    Name: rSelf
+  References:
+  - MutagenObjectType: ScriptVariableReference
+    VariableIndex: 1
+  - MutagenObjectType: ScriptVariableReference
+    VariableIndex: 2

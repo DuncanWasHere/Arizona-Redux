@@ -1,0 +1,40 @@
+FormKey: 0E8A0B:NovaArizona.esm
+EditorID: AZGreenwayGriffithMonitoringUnlockTerminal01
+FormVersion: 15
+ObjectBounds:
+  First: -12, -18, -23
+  Second: 52, 22, 19
+Name: Maintenance Terminal
+Model:
+  File: Terminals\Terminal01.NIF
+Description: ''
+LoopingSound: 018EC0:FalloutNV.esm
+PasswordNote: 0E8B50:NovaArizona.esm
+BaseHackingDifficulty: RequiresKey
+ServerType: Server6
+MenuItems:
+- ItemText: Release the chains
+  ResultText: Releasing...
+  MenuItemFlags:
+  - ForceRedraw
+  EmbeddedScript:
+    MetadataSummary:
+      RefCount: 1
+      VariableCount: 1
+      Enabled: 1
+    CompiledScript: 0x15000B00660100060020586B1100001C000100221002000000
+    SourceCode: >-
+      ref myLink
+
+      set myLink to getLinkedRef
+
+      myLink.disable
+    LocalVariables:
+    - Data:
+        Index: 1
+        Unknown: 0x208F2B1E0000000000000000
+        Unknown2: 0x68436861696E53
+      Name: myLink
+    References:
+    - MutagenObjectType: ScriptVariableReference
+      VariableIndex: 1
